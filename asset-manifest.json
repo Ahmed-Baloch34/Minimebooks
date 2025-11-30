@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Minimebooks/static/css/main.e241fea7.css",
+    "main.js": "/Minimebooks/static/js/main.e042f811.js",
+    "index.html": "/Minimebooks/index.html",
+    "main.e241fea7.css.map": "/Minimebooks/static/css/main.e241fea7.css.map",
+    "main.e042f811.js.map": "/Minimebooks/static/js/main.e042f811.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e241fea7.css",
+    "static/js/main.e042f811.js"
+  ]
+}
